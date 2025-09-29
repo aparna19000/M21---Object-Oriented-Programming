@@ -1,16 +1,20 @@
-# create a class
-class pair_elements:
-	
-	def twoSum(self, nums, target):
-		# create an empty dictionary
-		lookup = {}
+class Rectangle:
+    # Constructor to initialize length and width
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
 
-		# Iterate through the tuple
-		for i, num in enumerate(nums):
-			if target - num in lookup:
-				return (lookup[target - num], i )
-			lookup[num] = i
+    # Method to calculate area
+    def area(self):
+        return self.length * self.width
 
-# take input of dum from the user
-value = int(input("Enter sum for which you want to make this search : "))
-print("index1=%d, index2=%d" % pair_elements().twoSum((10,20,30,40,50,60,70),value))
+
+# --- Taking input from the user ---
+length = float(input("Enter the length of the rectangle: "))
+width = float(input("Enter the width of the rectangle: "))
+
+# Creating object of Rectangle class
+rect = Rectangle(length, width)
+
+# Display the area
+print("The area of the rectangle is:", rect.area())
